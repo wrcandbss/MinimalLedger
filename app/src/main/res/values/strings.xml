@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">简账</string>
+    <string name="widget_name">简账 · 今日收支</string>
+    <string name="widget_description">2×2 精致收支卡片，查看今日收支并一键快速记账</string>
+</resources>
